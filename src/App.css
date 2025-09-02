@@ -1,42 +1,67 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+/* Fondo general */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e6f0fa; /* azul claro, suave a la vista */
+  color: #333;
+}
+
+/* Contenedor principal */
+h1 {
   text-align: center;
+  color: #1a3d7c; /* azul más fuerte */
+  margin-top: 20px;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Formularios y secciones */
+form, div {
+  background: white;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Títulos de secciones */
+h2 {
+  color: #1a3d7c;
+  margin-bottom: 15px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+/* Etiquetas */
+label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
 }
 
-.card {
-  padding: 2em;
+/* Inputs */
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
 }
 
-.read-the-docs {
-  color: #888;
+/* Botones */
+button {
+  background-color: #1a73e8; /* azul Google */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1558b0; /* azul más oscuro */
+}
+
+/* Párrafos de datos */
+p {
+  margin: 5px 0;
 }
